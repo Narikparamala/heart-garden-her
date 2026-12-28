@@ -16,3 +16,5 @@ Heart forms completely from flowers → zoom across different flowers → cute b
 
 ## Deliverable wanted
 Working corrected scene HTML + honest frame-by-frame report: what was wrong, what changed, timestamps, remaining gaps.
+
+**READ `INTENTION-FOR-CLAUDE.md` FIRST** — owner's intention, inspiration, exact desired scene, missing pieces, errors/bugs, and instruction to watch the Instagram reel frame by frame: https://www.instagram.com/reel/DhVO0gJsu5f/
